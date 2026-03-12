@@ -1,0 +1,23 @@
+
+:root{--bg:#ffffff;--ink:#0f1720;--muted:#64748b;--accent:#0ea5a4;--maxw:980px}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color:var(--ink); margin:0; background:var(--bg); line-height:1.5}
+.container{max-width:var(--maxw); margin:0 auto; padding:28px}
+.hero{background:linear-gradient(90deg, rgba(14,165,164,0.06), rgba(14,165,164,0.02)); padding:44px 0; text-align:center}
+.hero h1{margin:0; font-size:28px}
+.role{color:var(--muted); margin-top:6px; font-weight:600}
+.tagline{margin:12px 0; color:var(--muted)}
+.contact, .timezone{color:var(--muted); font-size:13px; margin:4px 0}
+.cta-row{margin-top:14px}
+.btn{display:inline-block; padding:10px 16px; background:var(--accent); color:white; text-decoration:none; border-radius:8px; margin:6px}
+.btn.outline{background:transparent; color:var(--accent); border:1px solid var(--accent)}
+main h2{border-left:4px solid var(--accent); padding-left:12px; margin-top:28px}
+.case{border:1px solid #e6eef0; padding:14px; border-radius:8px; margin:12px 0; background:#fbfeff}
+.case h3{margin:0}
+.case .meta{color:var(--muted); font-size:13px}
+.doc{color:var(--accent); text-decoration:none; font-weight:600}
+footer{border-top:1px solid #eef2f6; padding:18px 0; text-align:center; color:var(--muted); font-size:13px}
+@media (min-width:760px){
+  .hero{padding:60px 0}
+  .hero h1{font-size:34px}
+}
